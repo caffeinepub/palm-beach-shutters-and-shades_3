@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+    /* Navy #1F3452 */
+    --primary: 0.28 0.075 244;
+    --primary-foreground: 1 0 0;
+    /* Near-black #1E1E1E */
+    --foreground: 0.18 0 0;
+    /* Off-white #F7F5F1 */
+    --background: 0.97 0.01 82;
+    /* White */
+    --card: 1 0 0;
+    --card-foreground: 0.18 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0 0;
+    /* Muted gray #6F6F6F */
+    --muted: 0.97 0.01 82;
+    --muted-foreground: 0.5 0 0;
+    --secondary: 0.94 0.018 82;
+    --secondary-foreground: 0.18 0 0;
+    --accent: 0.94 0.018 82;
+    --accent-foreground: 0.18 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Border #D6D0C6 */
+    --border: 0.85 0.018 82;
+    --input: 0.85 0.018 82;
+    --ring: 0.28 0.075 244;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.97 0.01 82;
+    --sidebar-foreground: 0.18 0 0;
+    --sidebar-primary: 0.28 0.075 244;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.018 82;
+    --sidebar-accent-foreground: 0.18 0 0;
+    --sidebar-border: 0.85 0.018 82;
+    --sidebar-ring: 0.28 0.075 244;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-playfair {
+    font-family: "Playfair Display", serif;
+  }
+
+  .animate-fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .animate-fade-up.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .animate-fade-up.delay-1 {
+    transition-delay: 0.1s;
+  }
+  .animate-fade-up.delay-2 {
+    transition-delay: 0.2s;
+  }
+  .animate-fade-up.delay-3 {
+    transition-delay: 0.3s;
+  }
+  .animate-fade-up.delay-4 {
+    transition-delay: 0.4s;
+  }
+}
